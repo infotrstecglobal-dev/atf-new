@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art-Tech Fuzion — Transforming Ideas Digitally</title>
+  <meta name="description" content="Premium web development studio. Business websites, e-commerce stores and custom web applications — transforming ideas digitally." />
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container-x nav-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0055FF"/>
+              <stop offset="1" stop-color="#00A3FF"/>
+            </linearGradient>
+            <linearGradient id="lg2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#00FF88"/>
+              <stop offset="1" stop-color="#00A3FF"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#lg)"/>
+          <path d="M16 20 L28 20 M22 20 L22 46" stroke="rgba(255,255,255,0.85)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+          <path d="M36 18 C46 18 48 30 40 34 C34 37 34 46 44 46" stroke="rgba(255,255,255,0.85)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+          <circle cx="30" cy="42" r="9" fill="url(#lg2)"/>
+          <path d="M26 46 C28 40 32 38 35 37 M26 46 C30 44 32 40 33 37" stroke="#0A0F20" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="brand-text">Art-Tech Fuzion
+          <small>Transforming Ideas Digitally</small>
+        </span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-blue btn-sm btn-desktop">Get a Free Consultation</a>
+        <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <nav class="mobile-menu" aria-label="Mobile">
+    <a href="index.html" class="active">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-blue">Get a Free Consultation</a>
+  </nav>
+
+  <!-- ================= HERO (3D KOALA) ================= -->
+  <section class="hero">
+    <div class="orb orb-blue" style="width:420px;height:420px;top:-80px;right:-120px;"></div>
+    <div class="orb orb-green" style="width:360px;height:360px;bottom:-60px;left:-120px;"></div>
+
+    <div class="container-x hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge reveal visible">
+          <span class="pulse"></span>
+          Art-Tech Fuzion &middot; Premium Web Studio
+        </div>
+        <h1 class="reveal visible reveal-delay-1">Transforming Ideas <span class="grad grad-flow">Digitally</span></h1>
+        <p class="hero-sub reveal visible reveal-delay-2">
+          Premium web solutions for modern businesses. We fuse art and technology
+          into fast, beautiful, high-performing websites that grow your brand.
+        </p>
+        <div class="hero-cta reveal visible reveal-delay-3">
+          <a href="services.html#packages" class="btn btn-blue">View Packages</a>
+          <a href="contact.html" class="btn btn-glass">Get a Free Consultation</a>
+        </div>
+        <div class="hero-stats reveal visible reveal-delay-4">
+          <div class="hero-stat">
+            <div class="num"><span data-count="120" data-suffix="+">0+</span></div>
+            <div class="label">Projects Delivered</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num"><span data-count="98" data-suffix="%">0%</span></div>
+            <div class="label">Client Satisfaction</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num"><span data-count="15" data-suffix="-45">0-45</span></div>
+            <div class="label">Days Avg. Delivery</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-3d reveal visible reveal-delay-2">
+        <div class="glow-ring" style="width:380px;height:380px;top:50%;left:50%;transform:translate(-50%,-50%);"></div>
+        <span class="hero-chip c1"><span class="dot green"></span> SEO Optimized</span>
+        <span class="hero-chip c2"><span class="dot blue"></span> 120+ Launched</span>
+        <span class="hero-chip c3"><span class="dot blue"></span> Fast Loading</span>
+        <span class="hero-chip c4"><span class="dot green"></span> 1 Month Free Support</span>
+        <canvas id="koala-canvas"></canvas>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span class="wheel"></span>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ================= TECH STACK MARQUEE ================= -->
+  <section class="section-sm" aria-label="Technologies we use">
+    <div class="container-x" style="text-align:center;margin-bottom:1.4rem;">
+      <span class="section-eyebrow" style="margin-bottom:0;"><span class="dot"></span> Our Tech Stack</span>
+    </div>
+    <div class="marquee-wrap">
+      <div class="marquee">
+        <span class="tech-chip" style="--chip:#61DAFB"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 8 L4 12 L8 16 M16 8 L20 12 L16 16" stroke-linecap="round" stroke-linejoin="round"/></svg>React</span>
+        <span class="tech-chip" style="--chip:#83CD29"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18 M12 3a15 15 0 0 1 0 18 M12 3a15 15 0 0 0 0 18" stroke-linecap="round"/></svg>Node.js</span>
+        <span class="tech-chip" style="--chip:#777BB4"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l9 5v8l-9 5-9-5V8z" stroke-linejoin="round"/><path d="M12 8v8 M8 10v4 M16 10v4" stroke-linecap="round"/></svg>PHP</span>
+        <span class="tech-chip" style="--chip:#DD0031"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6l4 4v14H5V7z" stroke-linejoin="round"/><path d="M9 3v4h6" stroke-linejoin="round"/></svg>Angular</span>
+        <span class="tech-chip" style="--chip:#F89820"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 16l4-8 4 8 M10 12h4" stroke-linecap="round" stroke-linejoin="round"/></svg>Java</span>
+        <span class="tech-chip" style="--chip:#4479A1"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" stroke-linecap="round"/></svg>MySQL</span>
+        <span class="tech-chip" style="--chip:#47A248"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z" stroke-linejoin="round"/><path d="M12 8v4 M12 12l3-2" stroke-linecap="round"/></svg>MongoDB</span>
+        <span class="tech-chip" style="--chip:#21759B"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18 M3 12h18 M3 19h18" stroke-linecap="round"/></svg>WordPress</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SNIPPET ================= -->
+  <section class="section" id="about-snippet">
+    <div class="container-x">
+      <div class="glass-card reveal" style="padding:3rem;">
+        <div class="orb orb-blue" style="width:260px;height:260px;top:-60px;right:40px;"></div>
+        <div style="max-width:760px;position:relative;">
+          <span class="section-eyebrow"><span class="dot"></span> Who We Are</span>
+          <h2 class="section-title" style="margin-bottom:1.2rem;">Where <span class="grad">Art</span> Meets <span class="grad-green">Technology</span></h2>
+          <p class="text-gray-light" style="font-size:1.05rem;line-height:1.8;margin-bottom:1.6rem;">
+            Art-Tech Fuzion is a full-stack web development studio that blends creative design with
+            engineering precision. From idea to launch, we craft digital experiences that look stunning,
+            load fast, and convert visitors into customers.
+          </p>
+          <a href="about.html" class="btn btn-glass btn-sm">
+            Read Our Story
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14 M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CORE SERVICES ================= -->
+  <section class="section" id="core-services">
+    <div class="container-x">
+      <div style="text-align:center;margin-bottom:3rem;" class="reveal">
+        <span class="section-eyebrow"><span class="dot"></span> Core Services</span>
+        <h2 class="section-title section-accent" style="padding-bottom:0.6rem;">What We <span class="grad">Build</span></h2>
+        <p class="section-sub" style="margin-inline:auto;margin-top:0.6rem;">
+          Three powerful service lines, one obsessive standard of quality.
+        </p>
+      </div>
+
+      <div class="grid-services">
+        <a href="services.html#business" class="glass-card tilt-card reveal" style="padding:2.2rem;text-decoration:none;color:inherit;display:block;">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18 M5 21V7l7-4 7 4v14 M9 21v-4h6v4 M9 10h.01 M12 10h.01 M15 10h.01" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-bottom:0.6rem;">Business Websites</h3>
+          <p class="text-gray-light" style="font-size:0.92rem;line-height:1.7;">
+            A professional online presence that builds instant trust — up to 5 beautifully crafted pages
+            with hosting, domain, SSL and more.
+          </p>
+        </a>
+
+        <a href="services.html#ecommerce" class="glass-card green tilt-card reveal reveal-delay-1" style="padding:2.2rem;text-decoration:none;color:inherit;display:block;">
+          <span class="icon-tile green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h2l2.4 12.4a1 1 0 0 0 1 .6h8.9a1 1 0 0 0 1-.8L21 8H6 M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z M18 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-bottom:0.6rem;">E-Commerce</h3>
+          <p class="text-gray-light" style="font-size:0.92rem;line-height:1.7;">
+            Launch a powerful online store with payments, shipping, coupons, order dashboards and
+            everything needed to sell successfully.
+          </p>
+        </a>
+
+        <a href="services.html#custom" class="glass-card tilt-card reveal reveal-delay-2" style="padding:2.2rem;text-decoration:none;color:inherit;display:block;">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 6L2 12l6 6 M16 6l6 6-6 6 M13 4l-2 16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.25rem;margin-bottom:0.6rem;">Custom Web Apps</h3>
+          <p class="text-gray-light" style="font-size:0.92rem;line-height:1.7;">
+            Fully customized software — CRM, ERP, portals, marketplaces and dashboards tailored to your
+            exact business workflow.
+          </p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PACKAGES ================= -->
+  <section class="section" id="packages">
+    <div class="container-x">
+      <div style="text-align:center;margin-bottom:3rem;" class="reveal">
+        <span class="section-eyebrow"><span class="dot"></span> Pricing</span>
+        <h2 class="section-title section-accent" style="padding-bottom:0.6rem;">Our <span class="grad">Packages</span></h2>
+        <p class="section-sub" style="margin-inline:auto;margin-top:0.6rem;">
+          Transparent pricing, premium quality. Pick the package that fits your business — upgrade anytime.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Card 1: Business Website Starter -->
+        <div class="glass-card pricing-card tilt-card reveal" id="business">
+          <div class="pricing-emoji">🌐</div>
+          <div class="pricing-name">Business Website Starter</div>
+          <div class="pricing-price">₹4,999 <small>one-time</small></div>
+          <p class="pricing-desc">Establish your business with a professional online presence.</p>
+
+          <div class="pricing-section-label">Includes</div>
+          <ul class="pricing-list">
+            <li>1-Year Hosting (10 GB SSD)</li>
+            <li>Free Domain (1 Year)</li>
+            <li>SSL Certificate</li>
+            <li>Professional Business Website (Up to 5 Pages)</li>
+            <li>Mobile Responsive</li>
+            <li>WhatsApp Chat</li>
+            <li>Contact Form &amp; Maps</li>
+            <li>Basic SEO</li>
+            <li>Google Analytics</li>
+            <li>1 Month Free Support</li>
+            <li>2 Business Emails</li>
+          </ul>
+
+          <div class="pricing-section-label green">Also Included</div>
+          <ul class="pricing-list">
+            <li>Premium Design</li>
+            <li>Fast Loading</li>
+            <li>Admin Panel Access</li>
+            <li>Social Media Integration</li>
+            <li>Premium Plugins</li>
+            <li>Free Training</li>
+          </ul>
+
+          <div class="pricing-terms">
+            <strong>Terms</strong><br />
+            Extra pages charged separately. Content by client. Domain extension charges may vary.
+          </div>
+
+          <a href="contact.html" class="btn btn-blue" style="margin-top:1.4rem;">Get Started</a>
+        </div>
+
+        <!-- Card 2: E-Commerce Professional -->
+        <div class="glass-card green pricing-card featured tilt-card reveal reveal-delay-1" id="ecommerce">
+          <div class="pricing-emoji">🛒</div>
+          <div class="pricing-name">E-Commerce Professional</div>
+          <div class="pricing-price">₹14,999 <small>starting</small></div>
+          <p class="pricing-desc">Launch a powerful online store with everything needed to sell successfully.</p>
+
+          <div class="pricing-section-label green">Includes</div>
+          <ul class="pricing-list">
+            <li>1-Year Hosting &amp; Domain</li>
+            <li>SSL &amp; Business Email</li>
+            <li>Premium E-Commerce Website</li>
+            <li>Product Management</li>
+            <li>Up to 10 Dummy Products</li>
+            <li>Payment Gateway</li>
+            <li>Shipping Integration</li>
+            <li>Coupon System</li>
+            <li>WhatsApp Order Support</li>
+            <li>Order Dashboard</li>
+            <li>Customer Login</li>
+          </ul>
+
+          <div class="pricing-section-label">Also Included</div>
+          <ul class="pricing-list">
+            <li>Premium UI/UX</li>
+            <li>SEO Ready</li>
+            <li>Speed &amp; Security Optimization</li>
+            <li>1 Month Priority Support</li>
+            <li>Premium Plugins</li>
+            <li>Training</li>
+          </ul>
+
+          <div class="pricing-terms">
+            <strong>Terms</strong><br />
+            Additional product uploads chargeable. PG KYC paid to provider. Advanced features quoted separately.
+          </div>
+
+          <a href="contact.html" class="btn btn-green" style="margin-top:1.4rem;">Start Selling</a>
+        </div>
+
+        <!-- Card 3: Custom Web Application -->
+        <div class="glass-card pricing-card tilt-card reveal reveal-delay-2" id="custom">
+          <div class="pricing-emoji">🚀</div>
+          <div class="pricing-name">Custom Web Application</div>
+          <div class="pricing-price">₹25,000 <small>starting</small></div>
+          <p class="pricing-desc">Fully customized software solutions designed specifically for your business.</p>
+
+          <div class="pricing-section-label amber">Ideal For</div>
+          <ul class="pricing-list">
+            <li>Hotel Booking, CRM, ERP, Healthcare, School Portals</li>
+            <li>Vendor Management, Marketplace, Appointments</li>
+            <li>Inventory &amp; Custom Dashboards</li>
+          </ul>
+
+          <div class="pricing-section-label">Includes</div>
+          <ul class="pricing-list">
+            <li>Custom UI/UX</li>
+            <li>Admin Dashboard</li>
+            <li>User Auth</li>
+            <li>Database Dev</li>
+            <li>API Integration</li>
+            <li>Responsive</li>
+            <li>Secure Login</li>
+            <li>Performance Optimization</li>
+            <li>SEO Architecture</li>
+            <li>Testing &amp; Deployment</li>
+          </ul>
+
+          <div class="pricing-terms">
+            <strong>Terms</strong><br />
+            Final pricing depends on scope. Third-party API charges extra. Timeline 15-45 days.
+          </div>
+
+          <a href="contact.html" class="btn btn-blue" style="margin-top:1.4rem;">Let&apos;s Talk</a>
+        </div>
+      </div>
+
+      <p style="text-align:center;margin-top:2.4rem;" class="reveal">
+        <a href="services.html#packages" class="btn btn-glass btn-sm">View Full Package Details</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= ADD-ON SERVICES ================= -->
+  <section class="section" id="addons" style="padding-top:0;">
+    <div class="container-x">
+      <div style="text-align:center;margin-bottom:2.4rem;" class="reveal">
+        <span class="section-eyebrow"><span class="dot"></span> Add-Ons</span>
+        <h2 class="section-title section-accent" style="padding-bottom:0.6rem;">Optional <span class="grad-green">Add-On Services</span></h2>
+      </div>
+
+      <div class="grid-addons">
+        <div class="addon-pill reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3 M11 8v6 M8 11h6" stroke-linecap="round"/></svg>
+          <span class="name">SEO Services</span><span class="price">₹22,000/mo</span>
+        </div>
+        <div class="addon-pill reveal reveal-delay-1">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 1 1-9-9 M21 3l-9 9 M21 3h-6 M21 3v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="name">Maintenance</span><span class="price">₹2,500/mo</span>
+        </div>
+        <div class="addon-pill reveal reveal-delay-2">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 7.2l5-.7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="name">Logo &amp; Branding</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0z M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="name">Social Media Mgmt</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal reveal-delay-1">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h7l-1 8 11-14h-7z" stroke-linejoin="round"/></svg>
+          <span class="name">Speed Optimization</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal reveal-delay-2">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="name">Security Hardening</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18 M12 3a15 15 0 0 1 0 18 M12 3a15 15 0 0 0 0 18" stroke-linecap="round"/></svg>
+          <span class="name">Google Profile Opt.</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal reveal-delay-1">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z" stroke-linejoin="round"/><path d="M4 6l8 6 8-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="name">Website Migration</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal reveal-delay-2">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 7l10 6L22 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="name">Professional Email Setup</span><span class="price">Custom</span>
+        </div>
+        <div class="addon-pill reveal">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2a10 10 0 0 0 0 20 10 10 0 0 0 0-20z M12 2v20" stroke-linecap="round"/></svg>
+          <span class="name">Digital Consulting</span><span class="price">Custom</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE US ================= -->
+  <section class="section" id="why-us">
+    <div class="container-x">
+      <div style="text-align:center;margin-bottom:3rem;" class="reveal">
+        <span class="section-eyebrow"><span class="dot"></span> Why Choose Us</span>
+        <h2 class="section-title section-accent" style="padding-bottom:0.6rem;">Built Different. <span class="grad">Delivered Better.</span></h2>
+      </div>
+
+      <div class="grid-why">
+        <div class="glass-card tilt-card reveal" style="padding:2rem;text-align:center;">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3 M11 8v6 M8 11h6" stroke-linecap="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.1rem;margin-bottom:0.5rem;">SEO Friendly</h3>
+          <p class="text-gray-light" style="font-size:0.88rem;line-height:1.6;">Clean architecture and on-page optimization from day one.</p>
+        </div>
+        <div class="glass-card green tilt-card reveal reveal-delay-1" style="padding:2rem;text-align:center;">
+          <span class="icon-tile green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h7l-1 8 11-14h-7z" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.1rem;margin-bottom:0.5rem;">Fast Loading</h3>
+          <p class="text-gray-light" style="font-size:0.88rem;line-height:1.6;">Optimized code, images and caching for instant page loads.</p>
+        </div>
+        <div class="glass-card tilt-card reveal reveal-delay-2" style="padding:2rem;text-align:center;">
+          <span class="icon-tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V5z" stroke-linejoin="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.1rem;margin-bottom:0.5rem;">1 Month Free Support</h3>
+          <p class="text-gray-light" style="font-size:0.88rem;line-height:1.6;">We stand behind every launch with a full month of support.</p>
+        </div>
+        <div class="glass-card green tilt-card reveal reveal-delay-3" style="padding:2rem;text-align:center;">
+          <span class="icon-tile green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4 M8 20h8" stroke-linecap="round"/></svg>
+          </span>
+          <h3 style="font-family:var(--font-display);font-size:1.1rem;margin-bottom:0.5rem;">Admin Panel Access</h3>
+          <p class="text-gray-light" style="font-size:0.88rem;line-height:1.6;">Full control to update your content anytime, no developer needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section" id="cta">
+    <div class="container-x">
+      <div class="glass-card reveal" style="padding:3.5rem 2rem;text-align:center;border-color:rgba(0,163,255,0.45);box-shadow:0 0 0 1px rgba(0,163,255,0.2), 0 24px 80px -20px rgba(0,85,255,0.5);">
+        <div class="orb orb-blue" style="width:300px;height:300px;bottom:-80px;left:-80px;"></div>
+        <div class="orb orb-green" style="width:240px;height:240px;top:-60px;right:-60px;"></div>
+        <div style="position:relative;">
+          <h2 class="section-title" style="margin-bottom:1rem;">Ready to Launch Your <span class="grad">Digital Presence?</span></h2>
+          <p class="section-sub" style="margin-inline:auto;margin-bottom:2rem;">
+            Get a free consultation today. Tell us your idea — we&apos;ll fuse art &amp; technology to bring it to life.
+          </p>
+          <a href="contact.html" class="btn btn-blue btn-lg" style="padding:1rem 2.4rem;font-size:1.05rem;">Contact Us Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container-x">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom:1rem;">
+            <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="4" y="4" width="56" height="56" rx="14" fill="#0055FF"/>
+              <path d="M16 20 L28 20 M22 20 L22 46" stroke="rgba(255,255,255,0.85)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+              <path d="M36 18 C46 18 48 30 40 34 C34 37 34 46 44 46" stroke="rgba(255,255,255,0.85)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+              <circle cx="30" cy="42" r="9" fill="#00FF88"/>
+              <path d="M26 46 C28 40 32 38 35 37 M26 46 C30 44 32 40 33 37" stroke="#0A0F20" stroke-width="2" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="brand-text">Art-Tech Fuzion <small>Transforming Ideas Digitally</small></span>
+          </a>
+          <p style="margin-top:0.8rem;max-width:320px;">
+            Agile like a Koala, sharp like tech. We fuse art and technology to deliver premium digital
+            experiences for modern businesses.
+          </p>
+          <div class="social-row" style="margin-top:1.2rem;">
+            <a href="#" class="social-btn" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.5.6c-.1.2-.3.3-.1.6.1.3.7 1.1 1.4 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1s.8-.9 1-1.2c.2-.3.4-.3.7-.2l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zm-9.5 15.5v-7h-2v7h2zM8.5 9.6a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2zM18.5 18.5v-3.9c0-2-.4-3.6-2.8-3.6-1.1 0-1.9.6-2.2 1.2h-.1v-1h-2v7.3h2v-3.6c0-.9.2-1.8 1.3-1.8s1.3 1.1 1.3 1.9v3.5h2z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Packages</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#business">Business Websites</a></li>
+            <li><a href="services.html#ecommerce">E-Commerce</a></li>
+            <li><a href="services.html#custom">Custom Web Apps</a></li>
+            <li><a href="services.html#addons">Add-On Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get In Touch</h4>
+          <p style="margin-bottom:0.6rem;">Ready to build something great?</p>
+          <a href="contact.html" class="btn btn-blue btn-sm">Start a Project</a>
+          <p style="margin-top:1rem;font-size:0.85rem;">Available 7 days a week<br />Mon–Sun · 10 AM – 8 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2025</span> Art-Tech Fuzion. All rights reserved.</span>
+        <span>Crafted with 💙 &amp; 💚 — Transforming Ideas Digitally.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <button class="back-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5 M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="cursor-glow-dot" aria-hidden="true"></div>
+
+  <script src="js/koala-scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
